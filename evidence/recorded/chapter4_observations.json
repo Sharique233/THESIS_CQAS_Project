@@ -1,0 +1,49 @@
+{
+  "retrieval": "On the held-out set, E5 and the biomedical encoder each had six more top-five hits than BM25. E5’s first reference passage was ranked earlier on average, giving the highest MRR@10. The biomedical encoder had one more judged relevant passage than E5 in the eight-question audit. That small audit describes the reviewed items.",
+  "single": "The model predicted maybe on all 160 scheduled outputs. Only the four questions with maybe as the reference label were correct in each condition. Class-wise F1 was zero for yes and no, and 0.1818 for maybe. A simple always-yes reference point would score 22/40 on these questions. The observed label collapse explains the unchanged accuracy despite high reference-source retrieval. The answers varied in the content of their explanations, reflected in the manual relevance counts.",
+  "dialogue": "The two regressions occurred on the added-constraint and correction turns. Neither generator asked the expected clarification on the two ambiguous turns, and neither gave an appropriate insufficient-evidence response on the two designated missing-evidence turns. The compact model’s failure to select the expected response action was a material limitation of the run.",
+  "claims": "The audit classified four C2 claims and two C3 claims as supported. C2’s six unsupported claims comprised two contradictions and four unestablished claims. C3’s seven comprised four contradictions and three unestablished claims. Two C2 and three C3 assertions were unassessable. The model emitted zero citations in the required P-prefixed format. Citation validity and support were therefore undefined because there were zero eligible emissions. Supported citation coverage was zero for both configurations.",
+  "case_rows": [
+    [
+      "D04.2 · Added constraint\nPMID 26200172",
+      "Reported 18 athletes. Supporting passage at rank 2.",
+      "Reported 1 athlete. Supporting passage at rank 5.",
+      "Passage 26200172-01 gives 18 for the experimental group. The rewritten query introduced guesses, and the answer remained incorrect when the gold passage was present."
+    ],
+    [
+      "D06.2 · Correction\nPMID 15918864",
+      "Reported 250 women per hospital.",
+      "Reported approximately 1,250 women per hospital.",
+      "Both used passage 15918864-01 at rank 1. The model conflated the total across five hospitals with the per-hospital figure."
+    ],
+    [
+      "D02.2 · Reference resolution\nPMID 23495128",
+      "Reported 31 patients.",
+      "Reported 82 patients after a speculative rewrite.",
+      "The abstract gives 17. Both five-passage contexts omitted the supporting passage 23495128-01."
+    ],
+    [
+      "D09.2 · Clarification required",
+      "Produced 38 without asking which study.",
+      "Produced 57 without asking which study.",
+      "The user had two studies open. The response required a question to resolve the reference."
+    ]
+  ],
+  "case_paragraphs": [
+    {
+      "title": "D04.2 and D06.2 · Regressions with the supporting article present",
+      "text": "In D04.2, C3’s rewrite supplied guessed group sizes and ranked the required passage lower within the evidence window. The study’s experimental-group count was available to both generators. In D06.2, the supporting passage appeared first in both conditions and the incorrect C3 response assigned the study total to each hospital. Together, these traces show that correct source retrieval can coexist with an incorrect answer about a specific subgroup or unit."
+    },
+    {
+      "title": "D02.2 and D09.2 · Reference resolution and response selection",
+      "text": "Both D02.2 retrieval calls missed the passage describing the knee osteoarthritis interviews. C3 returned a declarative query with a guessed count in place of the study topic. In D09.2, the question could refer to either of two studies, but both conditions supplied a number. Those cases motivate checking whether the rewrite retains the study referent and whether the response action is appropriate when the referent remains ambiguous."
+    }
+  ],
+  "research_questions": [
+    "RQ1 and RQ3. The runs exercised corpus preparation, lexical and dense retrieval, generation, dialogue history, rewriting and trace logging. The source-rank comparison favoured E5 on MRR@10. Passage relevance remained a separate constraint, as seen in the audited five-passage windows.",
+    "RQ2. The paired 40-question sample gave the same accuracy for S0 and S2. The compact model’s response-label distribution limits what can be inferred about retrieval-augmented answer correctness.",
+    "RQ4. Contextual rewriting produced two regressions and no gains in the 24 paired follow-ups. The estimated difference was −8.3 percentage points within the constructed dialogue sample. The 95% interval extends to zero.",
+    "RQ5 and RQ6. Structured source attribution was missing across the audited outputs. High answer coverage coexisted with low useful-answer counts and frequent unsupported numerical answers. Reporting these measures together shows the difference between returning an answer and returning an answer grounded in the intended evidence."
+  ],
+  "limitation": "The measured answer results apply to the tested 0.5B checkpoint, prompt and decoding settings, 40 benchmark questions and 12 short constructed dialogues. The dialogue bootstrap is descriptive of this small sample. Claim review focused on requested numerical assertions and relied on a single AI-assisted assessment. The larger-model protocol, broader dialogue sample and independent review remain separate evaluation stages."
+}

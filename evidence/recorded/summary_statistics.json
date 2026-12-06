@@ -1,0 +1,285 @@
+{
+  "retrieval": {
+    "bm25": {
+      "n": 200,
+      "hits": {
+        "1": 181,
+        "3": 191,
+        "5": 192,
+        "10": 194
+      },
+      "mrr_at_10": 0.9302083333333333,
+      "relevant": 16,
+      "passages_judged": 40,
+      "judged_questions": 8
+    },
+    "e5": {
+      "n": 200,
+      "hits": {
+        "1": 194,
+        "3": 198,
+        "5": 198,
+        "10": 198
+      },
+      "mrr_at_10": 0.9783333333333333,
+      "relevant": 18,
+      "passages_judged": 40,
+      "judged_questions": 8
+    },
+    "biomedical": {
+      "n": 200,
+      "hits": {
+        "1": 192,
+        "3": 197,
+        "5": 198,
+        "10": 199
+      },
+      "mrr_at_10": 0.9732916666666667,
+      "relevant": 19,
+      "passages_judged": 40,
+      "judged_questions": 8
+    }
+  },
+  "single": {
+    "S0": {
+      "attempted": 40,
+      "correct": 4,
+      "label_f1": {
+        "yes": 0.0,
+        "no": 0.0,
+        "maybe": 0.18181818181818182
+      },
+      "macro_f1": 0.06060606060606061,
+      "execution_failures": 0,
+      "unusable_label_outputs": 0,
+      "relevant": 0,
+      "reviewed": 8,
+      "confusion": {
+        "yes": {
+          "maybe": 22
+        },
+        "no": {
+          "maybe": 14
+        },
+        "maybe": {
+          "maybe": 4
+        }
+      },
+      "reference_source_in_prompt": 0
+    },
+    "S1": {
+      "attempted": 40,
+      "correct": 4,
+      "label_f1": {
+        "yes": 0.0,
+        "no": 0.0,
+        "maybe": 0.18181818181818182
+      },
+      "macro_f1": 0.06060606060606061,
+      "execution_failures": 0,
+      "unusable_label_outputs": 0,
+      "relevant": 2,
+      "reviewed": 8,
+      "confusion": {
+        "yes": {
+          "maybe": 22
+        },
+        "no": {
+          "maybe": 14
+        },
+        "maybe": {
+          "maybe": 4
+        }
+      },
+      "reference_source_in_prompt": 37
+    },
+    "S2": {
+      "attempted": 40,
+      "correct": 4,
+      "label_f1": {
+        "yes": 0.0,
+        "no": 0.0,
+        "maybe": 0.18181818181818182
+      },
+      "macro_f1": 0.06060606060606061,
+      "execution_failures": 0,
+      "unusable_label_outputs": 0,
+      "relevant": 4,
+      "reviewed": 8,
+      "confusion": {
+        "yes": {
+          "maybe": 22
+        },
+        "no": {
+          "maybe": 14
+        },
+        "maybe": {
+          "maybe": 4
+        }
+      },
+      "reference_source_in_prompt": 39
+    },
+    "S3": {
+      "attempted": 40,
+      "correct": 4,
+      "label_f1": {
+        "yes": 0.0,
+        "no": 0.0,
+        "maybe": 0.18181818181818182
+      },
+      "macro_f1": 0.06060606060606061,
+      "execution_failures": 0,
+      "unusable_label_outputs": 0,
+      "relevant": 3,
+      "reviewed": 8,
+      "confusion": {
+        "yes": {
+          "maybe": 22
+        },
+        "no": {
+          "maybe": 14
+        },
+        "maybe": {
+          "maybe": 4
+        }
+      },
+      "reference_source_in_prompt": 39
+    }
+  },
+  "single_pair": {
+    "both_success": 4,
+    "only_S0": 0,
+    "only_S2": 0,
+    "neither": 36,
+    "difference": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "dialogue": {
+    "C2": {
+      "n": 24,
+      "successes": 4,
+      "evaluated_categories": {
+        "Reference resolution": {
+          "success": 1,
+          "n": 2
+        },
+        "Added constraint": {
+          "success": 1,
+          "n": 2
+        },
+        "Correction": {
+          "success": 1,
+          "n": 2
+        },
+        "Topic change": {
+          "success": 1,
+          "n": 2
+        },
+        "Clarification required": {
+          "success": 0,
+          "n": 2
+        },
+        "Insufficient evidence": {
+          "success": 0,
+          "n": 2
+        }
+      },
+      "reviewed_designated": 12,
+      "claim_labels": {
+        "supported": 4,
+        "unestablished": 4,
+        "contradicted": 2,
+        "unassessable": 2
+      },
+      "assessable": 10,
+      "valid_citations": 0,
+      "citations": 0,
+      "supporting_links": 0,
+      "reviewed_citation_links": 0,
+      "claims_with_supported_citation": 0,
+      "substantive": 24,
+      "answerable": 20,
+      "successful_answer": 4,
+      "expected_insuff": 2,
+      "correct_insuff": 0,
+      "unnecessary_insuff": 0,
+      "runtime_failure": 0,
+      "rewrites_fallback": 0,
+      "status_format_valid": 0,
+      "timed_n": 24,
+      "median_s": 3.3700512714999604,
+      "p95_s": 5.388023089499892
+    },
+    "C3": {
+      "n": 24,
+      "successes": 2,
+      "evaluated_categories": {
+        "Reference resolution": {
+          "success": 1,
+          "n": 2
+        },
+        "Added constraint": {
+          "success": 0,
+          "n": 2
+        },
+        "Correction": {
+          "success": 0,
+          "n": 2
+        },
+        "Topic change": {
+          "success": 1,
+          "n": 2
+        },
+        "Clarification required": {
+          "success": 0,
+          "n": 2
+        },
+        "Insufficient evidence": {
+          "success": 0,
+          "n": 2
+        }
+      },
+      "reviewed_designated": 12,
+      "claim_labels": {
+        "supported": 2,
+        "unestablished": 3,
+        "contradicted": 4,
+        "unassessable": 3
+      },
+      "assessable": 9,
+      "valid_citations": 0,
+      "citations": 0,
+      "supporting_links": 0,
+      "reviewed_citation_links": 0,
+      "claims_with_supported_citation": 0,
+      "substantive": 22,
+      "answerable": 20,
+      "successful_answer": 2,
+      "expected_insuff": 2,
+      "correct_insuff": 0,
+      "unnecessary_insuff": 0,
+      "runtime_failure": 0,
+      "rewrites_fallback": 1,
+      "status_format_valid": 0,
+      "timed_n": 24,
+      "median_s": 5.8615308735002145,
+      "p95_s": 9.843191343449847
+    }
+  },
+  "dialogue_pair": {
+    "both_success": 2,
+    "C3_only": 0,
+    "C2_only": 2,
+    "neither": 20,
+    "paired_turns": 24,
+    "dialogues": 12,
+    "difference": -0.08333333333333333,
+    "ci": [
+      -0.20833333333333334,
+      0.0
+    ]
+  }
+}

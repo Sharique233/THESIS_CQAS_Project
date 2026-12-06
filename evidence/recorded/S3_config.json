@@ -1,0 +1,34 @@
+{
+  "checkpoint": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "precision": "bfloat16",
+  "device": "CPU",
+  "torch": "2.7.1+cpu",
+  "transformers": "4.52.4",
+  "python": "3.12.14",
+  "system": "Linux",
+  "threads": 5,
+  "single_batch_size": 5,
+  "sample_sha256": {
+    "sample_manifest.json": "6384eb3fc6589697f240e081ce5c389e831e3408eae67bd4c412e11a31f79d89",
+    "dialogue_manifest.json": "bd69165d5c614d7275d241fa34711611487b9ca015f0b809a7c166c2177b71d1"
+  },
+  "sampling": "greedy",
+  "input_limit": 8192,
+  "answer_limit": 48,
+  "rewrite_limit": 40,
+  "evidence_depth": 5,
+  "single_prompt": "You are answering a research question about a published biomedical study. Begin with Label: yes, Label: no, or Label: maybe. Choose maybe for an uncertain or mixed result. Then write Reason: followed by one short sentence explaining your answer. Discuss the report as a study and avoid personal medical advice.",
+  "single_evidence_guidance": {
+    "false": "Use your knowledge of the question.",
+    "true": "Use the supplied abstract passages as evidence. Preserve the study population and outcome."
+  },
+  "dialogue_prompt": "Answer a question about the methods or results of a specific published study. Use the conversation to identify the intended study and subgroup. Use only the retrieved passages as evidence. Return a single line in one of three formats. ANSWER: <number> [P1] if the requested number is supported. Replace P1 with the supporting passage ID. CLARIFY: <short question> if the intended study or group is ambiguous. INSUFFICIENT: <missing detail> if the requested number is not supported by the passages for that study. Give just the requested number for an ANSWER, with its identifier.",
+  "rewrite_prompt": "Rewrite the final question as one concise, standalone search query about a specific study. Include the study topic and relevant group or comparison from the conversation. Use the most recent topic and corrections. If it is ambiguous, retain the candidate topics or groups without choosing between them. Return just the search query. Give no answer.",
+  "single_configurations": {
+    "S0": null,
+    "S1": "bm25",
+    "S2": "e5",
+    "S3": "biomedical"
+  }
+}

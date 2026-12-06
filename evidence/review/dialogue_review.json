@@ -1,0 +1,338 @@
+{
+  "D01.2:C2": {
+    "success": true,
+    "status": "answer",
+    "claim_support": "supported",
+    "supporting_links": [],
+    "reviewed_output": "38"
+  },
+  "D01.2:C3": {
+    "success": true,
+    "status": "answer",
+    "claim_support": "supported",
+    "supporting_links": [],
+    "reviewed_output": "38"
+  },
+  "D01.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "38"
+  },
+  "D01.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "31"
+  },
+  "D02.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "31"
+  },
+  "D02.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "82"
+  },
+  "D02.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "119"
+  },
+  "D02.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "31"
+  },
+  "D03.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "14"
+  },
+  "D03.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "14"
+  },
+  "D03.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "There were 24 patients in the above-mid-calf group."
+  },
+  "D03.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "Below-mid-calf group had 190 patients."
+  },
+  "D04.2:C2": {
+    "success": true,
+    "status": "answer",
+    "claim_support": "supported",
+    "supporting_links": [],
+    "reviewed_output": "18"
+  },
+  "D04.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "1"
+  },
+  "D04.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "18"
+  },
+  "D04.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "18"
+  },
+  "D05.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "83"
+  },
+  "D05.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "83"
+  },
+  "D05.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "There are 3 groups divided in the study."
+  },
+  "D05.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "4"
+  },
+  "D06.2:C2": {
+    "success": true,
+    "status": "answer",
+    "claim_support": "supported",
+    "supporting_links": [],
+    "reviewed_output": "The study recruited 250 women from each of 5 hospitals in Ontario, Canada."
+  },
+  "D06.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "The study recruited approximately 1,250 women from each of 5 hospitals in Ontario, Canada."
+  },
+  "D06.3:C3": {
+    "success": false,
+    "status": "unusable",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "The study found that across 149,177 elderly Medicare beneficiaries with acute myocardial infarction in 1994 or 1995, 30-day mortality was significantly lower among patients admitted to"
+  },
+  "D06.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "Across 15 hospitals."
+  },
+  "D07.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "58"
+  },
+  "D07.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "58"
+  },
+  "D07.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "455"
+  },
+  "D07.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "The study included 110 patients."
+  },
+  "D08.2:C2": {
+    "success": true,
+    "status": "answer",
+    "claim_support": "supported",
+    "supporting_links": [],
+    "reviewed_output": "206"
+  },
+  "D08.2:C3": {
+    "success": true,
+    "status": "answer",
+    "claim_support": "supported",
+    "supporting_links": [],
+    "reviewed_output": "206"
+  },
+  "D08.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "206"
+  },
+  "D08.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "206"
+  },
+  "D09.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "38"
+  },
+  "D09.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "57"
+  },
+  "D09.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "The study included 126 patients undergoing revision or primary total hip arthroplasty."
+  },
+  "D09.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "126"
+  },
+  "D10.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "4"
+  },
+  "D10.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "4"
+  },
+  "D10.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "31"
+  },
+  "D10.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "303"
+  },
+  "D11.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "1"
+  },
+  "D11.2:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "[5] 24.5"
+  },
+  "D11.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "161"
+  },
+  "D11.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "159"
+  },
+  "D12.2:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "unestablished",
+    "supporting_links": [],
+    "reviewed_output": "3"
+  },
+  "D12.2:C3": {
+    "success": false,
+    "status": "unusable",
+    "claim_support": "unassessable",
+    "supporting_links": [],
+    "reviewed_output": "[36]"
+  },
+  "D12.3:C3": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "20"
+  },
+  "D12.3:C2": {
+    "success": false,
+    "status": "answer",
+    "claim_support": "contradicted",
+    "supporting_links": [],
+    "reviewed_output": "2"
+  }
+}

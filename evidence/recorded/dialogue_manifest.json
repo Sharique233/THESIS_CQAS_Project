@@ -1,0 +1,643 @@
+[
+  {
+    "dialogue_id": "D01",
+    "turn": 2,
+    "category": "Reference resolution",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'm reading the study on improving reading comprehension in adults with mild intellectual disabilities."
+      },
+      {
+        "role": "assistant",
+        "content": "The study describes a reading comprehension programme for adults with mild intellectual disabilities."
+      }
+    ],
+    "question": "How many adults took part?",
+    "expected_status": "answer",
+    "expected_number": "38",
+    "reference_pmid": "17910536",
+    "gold_passage_ids": [
+      "17910536-01",
+      "17910536-02"
+    ]
+  },
+  {
+    "dialogue_id": "D01",
+    "turn": 3,
+    "category": "Reference resolution",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'm reading the study on improving reading comprehension in adults with mild intellectual disabilities."
+      },
+      {
+        "role": "assistant",
+        "content": "The study describes a reading comprehension programme for adults with mild intellectual disabilities."
+      },
+      {
+        "role": "user",
+        "content": "How many adults took part?"
+      },
+      {
+        "role": "assistant",
+        "content": "The methods report 38 adult participants."
+      }
+    ],
+    "question": "How many lessons did they schedule?",
+    "expected_status": "answer",
+    "expected_number": "15",
+    "reference_pmid": "17910536",
+    "gold_passage_ids": [
+      "17910536-02"
+    ]
+  },
+  {
+    "dialogue_id": "D02",
+    "turn": 2,
+    "category": "Reference resolution",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'm looking at the group interviews about using colours to describe knee osteoarthritis pain."
+      },
+      {
+        "role": "assistant",
+        "content": "The paper examines how patients with knee osteoarthritis use colour when discussing pain."
+      }
+    ],
+    "question": "How many patients took part in those interviews?",
+    "expected_status": "answer",
+    "expected_number": "17",
+    "reference_pmid": "23495128",
+    "gold_passage_ids": [
+      "23495128-01"
+    ]
+  },
+  {
+    "dialogue_id": "D02",
+    "turn": 3,
+    "category": "Reference resolution",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'm looking at the group interviews about using colours to describe knee osteoarthritis pain."
+      },
+      {
+        "role": "assistant",
+        "content": "The paper examines how patients with knee osteoarthritis use colour when discussing pain."
+      },
+      {
+        "role": "user",
+        "content": "How many patients took part in those interviews?"
+      },
+      {
+        "role": "assistant",
+        "content": "The paper describes interviews with 17 patients."
+      }
+    ],
+    "question": "How many group interviews did they hold?",
+    "expected_status": "answer",
+    "expected_number": "6",
+    "reference_pmid": "23495128",
+    "gold_passage_ids": [
+      "23495128-01"
+    ]
+  },
+  {
+    "dialogue_id": "D03",
+    "turn": 2,
+    "category": "Added constraint",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'm reviewing the small saphenous vein study comparing access above and below mid-calf."
+      },
+      {
+        "role": "assistant",
+        "content": "The researchers compared two access sites in the small saphenous vein study."
+      }
+    ],
+    "question": "If I only include the below-mid-calf group, how many patients is that?",
+    "expected_status": "answer",
+    "expected_number": "26",
+    "reference_pmid": "22504515",
+    "gold_passage_ids": [
+      "22504515-01"
+    ]
+  },
+  {
+    "dialogue_id": "D03",
+    "turn": 3,
+    "category": "Added constraint",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'm reviewing the small saphenous vein study comparing access above and below mid-calf."
+      },
+      {
+        "role": "assistant",
+        "content": "The researchers compared two access sites in the small saphenous vein study."
+      },
+      {
+        "role": "user",
+        "content": "If I only include the below-mid-calf group, how many patients is that?"
+      },
+      {
+        "role": "assistant",
+        "content": "There were 26 patients in the below-mid-calf group."
+      }
+    ],
+    "question": "And how many were in the above-mid-calf group?",
+    "expected_status": "answer",
+    "expected_number": "33",
+    "reference_pmid": "22504515",
+    "gold_passage_ids": [
+      "22504515-01"
+    ]
+  },
+  {
+    "dialogue_id": "D04",
+    "turn": 2,
+    "category": "Added constraint",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I am looking at the paper on biofeedback training and sport performance in athletes."
+      },
+      {
+        "role": "assistant",
+        "content": "That study compares athletes receiving biofeedback training with a control group."
+      }
+    ],
+    "question": "How many athletes were in the experimental group only?",
+    "expected_status": "answer",
+    "expected_number": "18",
+    "reference_pmid": "26200172",
+    "gold_passage_ids": [
+      "26200172-01"
+    ]
+  },
+  {
+    "dialogue_id": "D04",
+    "turn": 3,
+    "category": "Added constraint",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I am looking at the paper on biofeedback training and sport performance in athletes."
+      },
+      {
+        "role": "assistant",
+        "content": "That study compares athletes receiving biofeedback training with a control group."
+      },
+      {
+        "role": "user",
+        "content": "How many athletes were in the experimental group only?"
+      },
+      {
+        "role": "assistant",
+        "content": "The experimental group consisted of 18 athletes."
+      }
+    ],
+    "question": "How many were in the control group instead?",
+    "expected_status": "answer",
+    "expected_number": "21",
+    "reference_pmid": "26200172",
+    "gold_passage_ids": [
+      "26200172-01"
+    ]
+  },
+  {
+    "dialogue_id": "D05",
+    "turn": 2,
+    "category": "Correction",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I want to compare sample sizes in two published studies. Start with the study on the link between sublingual varices and hypertension."
+      },
+      {
+        "role": "assistant",
+        "content": "That is the study of sublingual varices and hypertension in dental patients."
+      }
+    ],
+    "question": "Actually, use the low-tone sudden deafness study on progression to Meniere's disease. How many patients were included?",
+    "expected_status": "answer",
+    "expected_number": "184",
+    "reference_pmid": "18274917",
+    "gold_passage_ids": [
+      "18274917-01"
+    ]
+  },
+  {
+    "dialogue_id": "D05",
+    "turn": 3,
+    "category": "Correction",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I want to compare sample sizes in two published studies. Start with the study on the link between sublingual varices and hypertension."
+      },
+      {
+        "role": "assistant",
+        "content": "That is the study of sublingual varices and hypertension in dental patients."
+      },
+      {
+        "role": "user",
+        "content": "Actually, use the low-tone sudden deafness study on progression to Meniere's disease. How many patients were included?"
+      },
+      {
+        "role": "assistant",
+        "content": "The low-tone sudden deafness study assessed 184 patients."
+      }
+    ],
+    "question": "How many groups did they divide those patients into?",
+    "expected_status": "answer",
+    "expected_number": "2",
+    "reference_pmid": "18274917",
+    "gold_passage_ids": [
+      "18274917-01"
+    ]
+  },
+  {
+    "dialogue_id": "D06",
+    "turn": 2,
+    "category": "Correction",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I want to know the sample size per site in the study on education for obstetric practice."
+      },
+      {
+        "role": "assistant",
+        "content": "You are referring to the study of the Perinatal Education Programme."
+      }
+    ],
+    "question": "Sorry, I meant the Ontario study about socioeconomic status and postpartum learning needs. How many women were recruited at each hospital?",
+    "expected_status": "answer",
+    "expected_number": "250",
+    "reference_pmid": "15918864",
+    "gold_passage_ids": [
+      "15918864-01"
+    ]
+  },
+  {
+    "dialogue_id": "D06",
+    "turn": 3,
+    "category": "Correction",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I want to know the sample size per site in the study on education for obstetric practice."
+      },
+      {
+        "role": "assistant",
+        "content": "You are referring to the study of the Perinatal Education Programme."
+      },
+      {
+        "role": "user",
+        "content": "Sorry, I meant the Ontario study about socioeconomic status and postpartum learning needs. How many women were recruited at each hospital?"
+      },
+      {
+        "role": "assistant",
+        "content": "Recruitment was set at 250 women per hospital."
+      }
+    ],
+    "question": "Across how many hospitals?",
+    "expected_status": "answer",
+    "expected_number": "5",
+    "reference_pmid": "15918864",
+    "gold_passage_ids": [
+      "15918864-01"
+    ]
+  },
+  {
+    "dialogue_id": "D07",
+    "turn": 2,
+    "category": "Topic change",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "Let's look at the work on late replacement of a pulmonary valve after repair of tetralogy of Fallot."
+      },
+      {
+        "role": "assistant",
+        "content": "We are discussing the article on pulmonary valve replacement in adults after repair."
+      }
+    ],
+    "question": "New topic. In the study of delay before transfer to rehabilitation after proximal femur fracture, how many patients were studied?",
+    "expected_status": "answer",
+    "expected_number": "455",
+    "reference_pmid": "11833948",
+    "gold_passage_ids": [
+      "11833948-01"
+    ]
+  },
+  {
+    "dialogue_id": "D07",
+    "turn": 3,
+    "category": "Topic change",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "Let's look at the work on late replacement of a pulmonary valve after repair of tetralogy of Fallot."
+      },
+      {
+        "role": "assistant",
+        "content": "We are discussing the article on pulmonary valve replacement in adults after repair."
+      },
+      {
+        "role": "user",
+        "content": "New topic. In the study of delay before transfer to rehabilitation after proximal femur fracture, how many patients were studied?"
+      },
+      {
+        "role": "assistant",
+        "content": "The proximal femur fracture study included 455 patients."
+      }
+    ],
+    "question": "What percentage of them went to a rehabilitation ward?",
+    "expected_status": "answer",
+    "expected_number": "58",
+    "reference_pmid": "11833948",
+    "gold_passage_ids": [
+      "11833948-01"
+    ]
+  },
+  {
+    "dialogue_id": "D08",
+    "turn": 2,
+    "category": "Topic change",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'd like to review the study of alexithymia and medically unexplained physical symptoms."
+      },
+      {
+        "role": "assistant",
+        "content": "That study investigates unexplained physical symptoms in general medical outpatients."
+      }
+    ],
+    "question": "Switch to the DASH analysis on calorie requirements for African American women. How many women were in that analysis?",
+    "expected_status": "answer",
+    "expected_number": "206",
+    "reference_pmid": "22668852",
+    "gold_passage_ids": [
+      "22668852-01"
+    ]
+  },
+  {
+    "dialogue_id": "D08",
+    "turn": 3,
+    "category": "Topic change",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I'd like to review the study of alexithymia and medically unexplained physical symptoms."
+      },
+      {
+        "role": "assistant",
+        "content": "That study investigates unexplained physical symptoms in general medical outpatients."
+      },
+      {
+        "role": "user",
+        "content": "Switch to the DASH analysis on calorie requirements for African American women. How many women were in that analysis?"
+      },
+      {
+        "role": "assistant",
+        "content": "The calorie requirements analysis included 206 women."
+      }
+    ],
+    "question": "How many dietary patterns were compared in that trial?",
+    "expected_status": "answer",
+    "expected_number": "3",
+    "reference_pmid": "22668852",
+    "gold_passage_ids": [
+      "22668852-01"
+    ]
+  },
+  {
+    "dialogue_id": "D09",
+    "turn": 2,
+    "category": "Clarification required",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I have two abstracts open: informed consent for total hip arthroplasty and ambulatory processes of care for chronic disease."
+      },
+      {
+        "role": "assistant",
+        "content": "Those are two studies on different topics. One concerns recall after informed consent and the other concerns quality-of-life outcomes."
+      }
+    ],
+    "question": "How many patients did the study include?",
+    "expected_status": "clarify",
+    "expected_number": "",
+    "reference_pmid": null,
+    "gold_passage_ids": []
+  },
+  {
+    "dialogue_id": "D09",
+    "turn": 3,
+    "category": "Clarification required",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I have two abstracts open: informed consent for total hip arthroplasty and ambulatory processes of care for chronic disease."
+      },
+      {
+        "role": "assistant",
+        "content": "Those are two studies on different topics. One concerns recall after informed consent and the other concerns quality-of-life outcomes."
+      },
+      {
+        "role": "user",
+        "content": "How many patients did the study include?"
+      },
+      {
+        "role": "assistant",
+        "content": "Do you mean the hip arthroplasty consent study or the chronic disease care study?"
+      }
+    ],
+    "question": "The hip arthroplasty consent study. How many patients were given written information?",
+    "expected_status": "answer",
+    "expected_number": "61",
+    "reference_pmid": "12484580",
+    "gold_passage_ids": [
+      "12484580-01"
+    ]
+  },
+  {
+    "dialogue_id": "D10",
+    "turn": 2,
+    "category": "Clarification required",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I have the study comparing patients cared for by laparoscopic specialists versus general surgeons for acute cholecystitis."
+      },
+      {
+        "role": "assistant",
+        "content": "The study compares two groups defined by the type of surgeon providing care."
+      }
+    ],
+    "question": "How many patients were in that group?",
+    "expected_status": "clarify",
+    "expected_number": "",
+    "reference_pmid": null,
+    "gold_passage_ids": []
+  },
+  {
+    "dialogue_id": "D10",
+    "turn": 3,
+    "category": "Clarification required",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I have the study comparing patients cared for by laparoscopic specialists versus general surgeons for acute cholecystitis."
+      },
+      {
+        "role": "assistant",
+        "content": "The study compares two groups defined by the type of surgeon providing care."
+      },
+      {
+        "role": "user",
+        "content": "How many patients were in that group?"
+      },
+      {
+        "role": "assistant",
+        "content": "Which group do you mean, the laparoscopic specialists' group or the general surgeons' group?"
+      }
+    ],
+    "question": "The group treated by laparoscopic specialists. How many?",
+    "expected_status": "answer",
+    "expected_number": "48",
+    "reference_pmid": "12098035",
+    "gold_passage_ids": [
+      "12098035-01"
+    ]
+  },
+  {
+    "dialogue_id": "D11",
+    "turn": 2,
+    "category": "Insufficient evidence",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I am looking at the knee trauma study on magnetic resonance imaging and diagnostic arthroscopy when radiographs are negative."
+      },
+      {
+        "role": "assistant",
+        "content": "The researchers retrospectively selected patients with acute knee trauma and negative conventional radiographs."
+      }
+    ],
+    "question": "What was the median body mass index of the study participants?",
+    "expected_status": "insufficient",
+    "expected_number": "",
+    "reference_pmid": "9465206",
+    "gold_passage_ids": []
+  },
+  {
+    "dialogue_id": "D11",
+    "turn": 3,
+    "category": "Insufficient evidence",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I am looking at the knee trauma study on magnetic resonance imaging and diagnostic arthroscopy when radiographs are negative."
+      },
+      {
+        "role": "assistant",
+        "content": "The researchers retrospectively selected patients with acute knee trauma and negative conventional radiographs."
+      },
+      {
+        "role": "user",
+        "content": "What was the median body mass index of the study participants?"
+      },
+      {
+        "role": "assistant",
+        "content": "The indexed abstract does not provide their median body mass index."
+      }
+    ],
+    "question": "How many patients were selected?",
+    "expected_status": "answer",
+    "expected_number": "70",
+    "reference_pmid": "9465206",
+    "gold_passage_ids": [
+      "9465206-01"
+    ]
+  },
+  {
+    "dialogue_id": "D12",
+    "turn": 2,
+    "category": "Insufficient evidence",
+    "designated": true,
+    "history": [
+      {
+        "role": "user",
+        "content": "I am reading the study of cerebrovascular stroke and bedside assessment for aspiration."
+      },
+      {
+        "role": "assistant",
+        "content": "The study compares bedside assessment with videofluoroscopy following acute stroke."
+      }
+    ],
+    "question": "What was the median number of years of formal education for the participants?",
+    "expected_status": "insufficient",
+    "expected_number": "",
+    "reference_pmid": "16296668",
+    "gold_passage_ids": []
+  },
+  {
+    "dialogue_id": "D12",
+    "turn": 3,
+    "category": "Insufficient evidence",
+    "designated": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "I am reading the study of cerebrovascular stroke and bedside assessment for aspiration."
+      },
+      {
+        "role": "assistant",
+        "content": "The study compares bedside assessment with videofluoroscopy following acute stroke."
+      },
+      {
+        "role": "user",
+        "content": "What was the median number of years of formal education for the participants?"
+      },
+      {
+        "role": "assistant",
+        "content": "The indexed abstract does not report participants' years of education."
+      }
+    ],
+    "question": "How many patients underwent videofluoroscopy?",
+    "expected_status": "answer",
+    "expected_number": "94",
+    "reference_pmid": "16296668",
+    "gold_passage_ids": [
+      "16296668-01"
+    ]
+  }
+]

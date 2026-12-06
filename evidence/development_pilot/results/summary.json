@@ -1,0 +1,55 @@
+{
+  "experiment": "PubMedQA PQA-L development retrieval pilot",
+  "seed": 42,
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "label_counts": {
+    "yes": 55,
+    "no": 34,
+    "maybe": 11
+  },
+  "corpus_sources": 1000,
+  "passages": 2303,
+  "chunk_policy": "200 tokens measured with both embedding tokenizers",
+  "corpus_manifest_sha256": "ef29642cfff1a59118c4fa50890b342e1da350b96d2a3ce6ebe819f19bc1e5e6",
+  "input_sha256": {
+    "ori_pqal.json": "8b3276be8942ebbd77f3ddcda12c1749bf0e490045a736fd8438ee40cf37a41d",
+    "test_ground_truth.json": "939fe566f09017d13b1ca64d2ddfee0bc2374b366048152997669cccedc44d51"
+  },
+  "model_revisions": {
+    "e5": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+    "biomedical": "96786c7024f95c5aac7f2b9a18086c7b97b23036"
+  },
+  "results": {
+    "bm25": {
+      "n": 100,
+      "hits": {
+        "1": 92,
+        "3": 95,
+        "5": 96,
+        "10": 97
+      },
+      "mrr_at_10": 0.9368333333333334
+    },
+    "e5": {
+      "n": 100,
+      "hits": {
+        "1": 97,
+        "3": 98,
+        "5": 99,
+        "10": 99
+      },
+      "mrr_at_10": 0.977
+    },
+    "biomedical": {
+      "n": 100,
+      "hits": {
+        "1": 96,
+        "3": 97,
+        "5": 97,
+        "10": 98
+      },
+      "mrr_at_10": 0.9661111111111111
+    }
+  }
+}
